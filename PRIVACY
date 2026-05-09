@@ -1,0 +1,32 @@
+Privacy Policy for CareGiving
+
+Effective Date: 12 February 2026
+
+1. Introduction Welcome to CareGiving (“the App”). We believe that medical, financial, and personal care data require absolute confidentiality. This Privacy Policy explains how your information is collected, used, and protected when you use our App across iOS and macOS devices.
+2. Data Storage and CloudKit Syncing The App uses Apple’s native CloudKit technology to store and synchronise your data across your devices.
+	•	Private Data: Any data you create that is not explicitly shared with others is stored securely in your personal, private iCloud database.
+	•	Shared Data: When you use the App’s “Manage Access” features to invite Caregivers or Care Circle members, that specific patient profile and its associated data are stored in a Shared iCloud database managed entirely by Apple.
+	•	No Third-Party Servers: We (the developer) do not own, rent, or operate any servers that process your data. All data transmission occurs directly between your Apple devices and Apple’s iCloud servers.
+
+3. Data Collection by the Developer We do not collect, harvest, transmit, or store any of your personal, medical, or financial data. Because the App relies entirely on your personal iCloud account, the developer of this App has no access to:
+	•	Patient profiles, medical conditions, or care schedules.
+	•	Financial metrics, billing rates, or caregiver profitability data.
+	•	Chat logs, photos, or timeline updates.
+	•	Caregiver GPS timeclock locations or shift data.
+	•	Your name, email address, or iCloud account details.
+
+4. Location Data The App includes a “Timeclock” feature for Caregivers that utilises GPS location data to verify shift check-ins.
+	•	This location data is captured only when a shift is started or ended.
+	•	The captured location coordinates are saved directly to the patient’s shift log in iCloud.
+	•	This data is visible only to the Administrator who manages the patient profile and the Caregiver who logged it. It is never transmitted to the developer or any third-party marketing services.
+
+5. Analytics and Tracking The App does not use any third-party analytics, tracking frameworks, or advertising SDKs. We do not track your usage behavior, and we do not sell or share any information with advertisers or data brokers.
+
+6. User Control and Data Deletion Because your data is stored in your iCloud account, you have complete control over it:
+	•	You can delete patient profiles, shifts, or chat messages directly within the App, which will permanently remove them from your iCloud database.
+	•	You can revoke access to shared Caregivers or Care Circle members at any time using the App’s “Manage Access” tools.
+	•	You can delete all App data from your iCloud account by navigating to your device’s native Settings > Apple ID > iCloud > Manage Account Storage.
+
+7. Changes to This Privacy Policy We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the “Effective Date” at the top. You are advised to review this Privacy Policy periodically for any changes.
+
+8. Contact Us If you have any questions about this Privacy Policy, please contact us at: 888jjm@gmail.com
