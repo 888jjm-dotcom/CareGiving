@@ -1,0 +1,27 @@
+We are dedicated to providing care agencies, caregivers, and families with a reliable and seamless coordination experience.
+
+##Frequently Asked Questions (FAQ)##
+
+How does data syncing work? 
+CareGiving uses Apple’s native CloudKit technology. 
+All patient profiles, chat timelines, and shift schedules are synced securely across your devices using your existing iCloud account.
+
+I am an Admin. How do I invite a Caregiver or Family Member?
+	1.	Open the App and select the patient/client profile from the sidebar.
+	2.	Tap the Manage Access button.
+	3.	Select the role you want to grant (Caregiver or Care Circle).
+	4.	Share the generated secure link via Apple Messages/Whatsapp/Email etc.
+
+Why aren’t my chat messages syncing to other devices immediately? Because the app relies on iCloud background syncing, messages occasionally take a few moments to appear on secondary devices. If you are waiting for an update, navigating away from the chat thread and opening it again will force the app to fetch the latest messages.
+How do I export my agency’s financial data? Administrators can navigate to the Export System in the Settings tab. From there, you can generate a .carebackup (JSON) file containing all financial and operational data for external reporting.
+
+Contact Us
+If you are experiencing a technical issue, have a feature request, or need assistance with your agency’s setup, we are here to help.
+Email Support: 888jjm@gmail.com
+
+When emailing support, please include:
+	•	The device you are using (e.g. iPhone 15 Pro, MacBook Air)
+	•	Your current iOS/macOS version
+	•	A brief description of the issue or the exact error message you are seeing.
+
+(Note: Because we prioritise privacy and use CloudKit, we do not have access to your database. Please do not send sensitive patient or financial information in your support requests).
